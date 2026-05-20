@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-07T18:11:58 IST" name="Default suite" finished-at="2026-05-07T18:12:31 IST" duration-ms="33350">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T18:11:58 IST" name="Default test" finished-at="2026-05-07T18:12:31 IST" duration-ms="33350">
+      <class name="project.DropdownMenu">
+        <test-method is-config="true" signature="setup()[pri:0, instance:project.DropdownMenu@139982de]" started-at="2026-05-07T18:11:58 IST" name="setup" finished-at="2026-05-07T18:12:05 IST" duration-ms="7681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="registrationTest()[pri:1, instance:project.DropdownMenu@139982de]" started-at="2026-05-07T18:12:05 IST" name="registrationTest" finished-at="2026-05-07T18:12:23 IST" duration-ms="18140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationTest -->
+        <test-method signature="countryList()[pri:2, instance:project.DropdownMenu@139982de]" started-at="2026-05-07T18:12:24 IST" name="countryList" finished-at="2026-05-07T18:12:27 IST" depends-on-methods="project.DropdownMenu.registrationTest" duration-ms="3953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countryList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.DropdownMenu@139982de]" started-at="2026-05-07T18:12:27 IST" name="tearDown" finished-at="2026-05-07T18:12:31 IST" duration-ms="3482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- project.DropdownMenu -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
